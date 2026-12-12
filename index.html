@@ -1,0 +1,153 @@
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>iluo</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #fff;
+      --main-color: rgba(0, 0, 0, 1);
+      --muted-color: rgba(0, 0, 0, 0.07);
+    }
+    .signs {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: center;
+    }
+    .sign {
+      margin: 16px;
+      width: 48px;
+      height: 48px;
+      border: 2px solid var(--muted-color);
+      position: relative;
+    }
+    .sign-i {
+      border-left-color: var(--main-color);
+    }
+    .sign-l {
+      border-left-color: var(--main-color);
+      border-bottom-color: var(--main-color);
+    }
+    .sign-u {
+      border-left-color: var(--main-color);
+      border-bottom-color: var(--main-color);
+      border-right-color: var(--main-color);
+    }
+    .sign-o {
+      border-color: var(--main-color);
+    }
+    .sign-5 {
+      border-color: var(--main-color);
+    }
+    .sign-5::before {
+      content: "";
+      display: block;
+      width: 100%;
+      height: 2px;
+      background-color: var(--main-color);
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+    .sign-6 {
+      border-color: var(--main-color);
+    }    
+    .sign-6::before {
+      content: "";
+      display: block;
+      width: 100%;
+      height: 2px;
+      background-color: var(--main-color);
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+    .sign-6::after {
+      content: "";
+      display: block;
+      width: 2px;
+      height: 100%;
+      background-color: var(--main-color);
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+    .sign-7 {
+      border-color: var(--main-color);
+      background-color: var(--main-color);
+    }
+    .sign-m {
+      border-color: var(--main-color);
+      border-radius: 50%;
+    }
+    .sign-q {
+      border-color: var(--main-color);
+      border-radius: 50%;
+    }
+    .sign-q::before {
+      content: "";
+      display: block;
+      width: 100%;
+      height: 2px;
+      background-color: var(--main-color);
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+    .sign-h {
+      border-color: var(--main-color);
+      border-radius: 50%;
+    }
+    .sign-h::before {
+      content: "";
+      display: block;
+      width: 100%;
+      height: 2px;
+      background-color: var(--main-color);
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+    .sign-h::after {
+      content: "";
+      display: block;
+      width: 2px;
+      height: 100%;
+      background-color: var(--main-color);
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+    .sign-y {
+      border-color: var(--main-color);
+      border-radius: 50%;
+      background-color: var(--main-color);
+    }
+  </style>
+</head>
+<body>
+  <div class="signs signs-1">
+    <div class="sign sign-i"></div>
+    <div class="sign sign-l"></div>
+    <div class="sign sign-u"></div>
+    <div class="sign sign-o"></div>
+  </div>
+  <div class="signs signs-2">
+    <div class="sign sign-5"></div>
+    <div class="sign sign-6"></div>
+    <div class="sign sign-7"></div>
+  </div>
+  <div class="signs signs-3">
+    <div class="sign sign-m"></div>
+    <div class="sign sign-q"></div>
+    <div class="sign sign-h"></div>
+    <div class="sign sign-y"></div>
+  </div>
+</body>
